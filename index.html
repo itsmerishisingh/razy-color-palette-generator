@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colour Palette Generator — RAZY</title>
+<meta name="description" content="Generate accessible colour palettes from one base colour, with HEX, RGB, HSL, contrast checks and CSS export.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <p class="eyebrow">RAZY · Design tool</p>
+    <h1>Colour Palette Generator</h1>
+  </div>
+</header>
+<main>
+  <section class="controls" aria-label="Palette controls">
+    <label>Base colour
+      <span class="colour-input">
+        <input id="picker" type="color" value="#2563eb">
+        <input id="hex" type="text" value="#2563eb" spellcheck="false" aria-label="Base colour hex value">
+      </span>
+    </label>
+    <label>Harmony
+      <select id="mode">
+        <option value="analogous">Analogous</option>
+        <option value="complementary">Complementary</option>
+        <option value="triadic">Triadic</option>
+        <option value="split-complementary">Split complementary</option>
+        <option value="monochromatic">Monochromatic</option>
+      </select>
+    </label>
+    <button id="random" type="button">Random base</button>
+    <button id="copy-css" type="button">Copy CSS variables</button>
+  </section>
+  <section id="palette" class="palette" aria-label="Generated palette"></section>
+  <p class="hint">Tap any value to copy it. Contrast is checked against white; 4.5:1 or higher passes WCAG AA for normal text.</p>
+</main>
+<footer>Everything runs locally in your browser. Nothing is uploaded.</footer>
+<p id="toast" role="status" aria-live="polite"></p>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

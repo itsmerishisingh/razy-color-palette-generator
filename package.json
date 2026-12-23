@@ -1,0 +1,10 @@
+{
+  "name": "razy-color-palette-generator",
+  "version": "1.0.0",
+  "description": "Generate accessible colour palettes from one base colour, with HEX, RGB, HSL, contrast checks and CSS export.",
+  "type": "module",
+  "private": true,
+  "scripts": { "test": "node --test", "start": "npx --yes serve ." },
+  "author": "Rishi Singh",
+  "license": "MIT"
+}
